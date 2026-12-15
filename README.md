@@ -51,6 +51,7 @@ A curated list of ASCII Art resources
 * http://patorjk.com/software/taag/
 * http://asciiflow.com/
 * https://www.alt-codes.net/editor.php
+* [CHRIST IS ASCii](https://christ-is-ascii.pages.dev/) - Real-time WebGPU & WebGL2 ASCII art and fluid physics studio ([source](https://github.com/ovco/christ-is-ascii))
 
 ## Libraries
 
